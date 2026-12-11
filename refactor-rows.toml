@@ -1,0 +1,73 @@
+[[questions]]
+id = "REF-1"
+list = "refactor"
+binding = "B"
+answerer = "reviewer"
+proof = "reading"
+owner = "oracle"
+scope = "locator"
+applies = "production"
+text = "Did every test chosen to show unchanged behaviour pass both before and after the change, with the report of each run named?"
+
+[[questions]]
+id = "REF-2"
+list = "refactor"
+binding = "B"
+answerer = "reviewer"
+proof = "reading"
+owner = "oracle"
+scope = "locator"
+text = "Is every test that changed in the change a migrated test listed in the change record, with none deleted, weakened, skipped or marked expected-to-fail; and does each architecture check the change adds follow the project's declared rule for adding such checks, with no boundary crossed by the change?"
+
+[[questions]]
+id = "REF-3"
+list = "refactor"
+binding = "B"
+answerer = "reviewer"
+proof = "reading"
+owner = "implementation"
+scope = "locator"
+applies = "production"
+text = "Does every behaviour the change does not mean to alter stay identical before and after the change, as a user or caller observes it, shown by the project's existing behaviour checks or by a comparison the delivery names?"
+
+[[questions]]
+id = "REF-4"
+list = "refactor"
+binding = "B"
+answerer = "reviewer"
+proof = "reading"
+owner = "product"
+scope = "locator"
+text = "Do the expectations the product states to its users (promises and acceptance criteria) read as they did before the change?"
+
+[[questions]]
+id = "REF-5"
+list = "refactor"
+binding = "B"
+answerer = "reviewer"
+proof = "reading"
+owner = "design"
+scope = "locator"
+applies = "production"
+text = "Is no architecture boundary the project declares in its own rules crossed by the change, and is each guard the change adds made as the project's declared rule for guards says, and shown to fail on a violation?"
+
+[[questions]]
+id = "REF-6"
+list = "refactor"
+binding = "B"
+answerer = "reviewer"
+proof = "absence"
+owner = "design"
+scope = "locator"
+text = "Are the modules the design record names as moving or being removed moved or removed, and is each named module with nothing to move listed in the change record?"
+
+[[questions]]
+id = "REF-7"
+list = "refactor"
+binding = "B"
+answerer = "reviewer"
+proof = "absence"
+owner = "design"
+scope = "locator"
+text = "Does the change record name every change to a public interface, with the tests migrated to match it, or say none?"
+

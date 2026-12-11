@@ -1,0 +1,5 @@
+# Golden of the shipped refactor-flow plugin (plugin door, slice 1). The manifest keys beyond name and version are design-level and
+# may change at the design pause; the golden is the oracle's expected content, and test_plugin_folder_ships checks the shipped
+# folder against it byte for byte.
+name = "refactor-flow"
+version = "1.0.0"
